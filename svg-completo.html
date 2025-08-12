@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Mental - Protocolo HTTP</title>
+    
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            text-align: center;
+            background-color: #f8f9fa;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .mapa-container {
+            width: 95%;
+            height: 85vh;
+            margin: 20px auto;
+            border: 1px solid #dee2e6;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            overflow: auto;
+        }
+        
+        .nodo-clickable {
+            cursor: pointer;
+        }
+        .nodo-clickable:hover {
+            opacity: 0.8; 
+        }
+        
+        .grupo-hijos {
+            transition: opacity 0.4s ease-in-out;
+            opacity: 1;
+        }
+        .grupo-hijos.oculto {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.4s ease-in-out, visibility 0s linear 0.4s;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Mapa Mental Completo: Protocolo HTTP 🧠</h1>
+    <p>Haz clic en los nodos con el símbolo `+` para expandir sus ramas.</p>
+
+    <div class="mapa-container">
+        <svg width="100%" height="100%">
+            <g transform="translate(300, 7800) scale(0.3)">
+                
+                <g id="nodo-0" class="node nodo-clickable" transform="translate(0, 0)">
+                    <rect rx="8" ry="8" style="fill: rgb(195, 202, 255);" x="-18" y="-27.5" width="175" height="55"></rect>
+                    <text class="node-name" style="text-anchor: start; font-size: 20px; font-family: 'Google Sans'; dominant-baseline: middle; fill: rgb(0, 0, 0); pointer-events: none;">Protocolo HTTP</text>
+                    <circle r="12" fill-opacity="1" transform="translate(179, 0)" style="fill: rgb(195, 202, 255);"></circle>
+                    <text id="symbol-nodo-0" class="expand-symbol" transform="translate(179, 0)" style="font-size: 20px; text-anchor: middle; font-family: 'Google Sans'; fill: rgb(0, 0, 0); pointer-events: none; dominant-baseline: middle;">+</text>
+                </g>
+
+                <g id="hijos-nodo-0" class="grupo-hijos oculto">
+                    <path class="link" d="M 179 0 C 215 0, 215 -6610, 251 -6610" style="fill: none; stroke: rgb(195, 202, 255); stroke-width: 2px;"></path>
+                    <path class="link" d="M 179 0 C 215 0, 215 -4070, 251 -4070" style="fill: none; stroke: rgb(195, 202, 255); stroke-width: 2px;"></path>
+                    <path class="link" d="M 179 0 C 215 0, 215 -1750, 251 -1750" style="fill: none; stroke: rgb(195, 202, 255); stroke-width: 2px;"></path>
+                    <path class="link" d="M 179 0 C 215 0, 215 2130, 251 2130" style="fill: none; stroke: rgb(195, 202, 255); stroke-width: 2px;"></path>
+                    <path class="link" d="M 179 0 C 215 0, 215 6610, 251 6610" style="fill: none; stroke: rgb(195, 202, 255); stroke-width: 2px;"></path>
+                    <g id="nodo-1" class="node nodo-clickable" transform="translate(269, -6610)">
+                        <rect rx="8" ry="8" style="fill: rgb(186, 211, 238);" x="-18" y="-27.5" width="167.390625" height="55"></rect>
+                        <text class="node-name" style="text-anchor: start; font-size: 20px; font-family: 'Google Sans'; dominant-baseline: middle; fill: rgb(0, 0, 0); pointer-events: none;">Generalidades</text>
+                        <circle r="12" fill-opacity="1" transform="translate(171.390625, 0)" style="fill: rgb(186, 211, 238);"></circle>
+                        <text id="symbol-nodo-1" class="expand-symbol" transform="translate(171.390625, 0)" style="font-size: 20px; text-anchor: middle; font-family: 'Google Sans'; fill: rgb(0, 0, 0); pointer-events: none; dominant-baseline: middle;">+</text>
+                    </g>
+                    <g id="nodo-2" class="node nodo-clickable" transform="translate(269, -4070)">
+                        <rect rx="8" ry="8" style="fill: rgb(186, 211, 238);" x="-18" y="-27.5" width="121.53125" height="55"></rect>
+                        <text class="node-name" style="text-anchor: start; font-size: 20px; font-family: 'Google Sans'; dominant-baseline: middle; fill: rgb(0, 0, 0); pointer-events: none;">Evolución</text>
+                        <circle r="12" fill-opacity="1" transform="translate(125.53125, 0)" style="fill: rgb(186, 211, 238);"></circle>
+                        <text id="symbol-nodo-2" class="expand-symbol" transform="translate(125.53125, 0)" style="font-size: 20px; text-anchor: middle; font-family: 'Google Sans'; fill: rgb(0, 0, 0); pointer-events: none; dominant-baseline: middle;">+</text>
+                    </g>
+                    <g id="nodo-3" class="node nodo-clickable" transform="translate(269, -1750)">
+                        <rect rx="8" ry="8" style="fill: rgb(186, 211, 238);" x="-18" y="-27.5" width="208.1875" height="55"></rect>
+                        <text class="node-name" style="text-anchor: start; font-size: 20px; font-family: 'Google Sans'; dominant-baseline: middle; fill: rgb(0, 0, 0); pointer-events: none;">Encabezados HTTP</text>
+                        <circle r="12" fill-opacity="1" transform="translate(212.1875, 0)" style="fill: rgb(186, 211, 238);"></circle>
+                        <text id="symbol-nodo-3" class="expand-symbol" transform="translate(212.1875, 0)" style="font-size: 20px; text-anchor: middle; font-family: 'Google Sans'; fill: rgb(0, 0, 0); pointer-events: none; dominant-baseline: middle;">+</text>
+                    </g>
+                    <g id="nodo-4" class="node nodo-clickable" transform="translate(269, 2130)">
+                        <rect rx="8" ry="8" style="fill: rgb(186, 211, 238);" x="-18" y="-27.5" width="168" height="55"></rect>
+                        <text class="node-name" style="text-anchor: start; font-size: 20px; font-family: 'Google Sans'; dominant-baseline: middle; fill: rgb(0, 0, 0); pointer-events: none;">Métodos HTTP</text>
+                        <circle r="12" fill-opacity="1" transform="translate(172, 0)" style="fill: rgb(186, 211, 238);"></circle>
+                        <text id="symbol-nodo-4" class="expand-symbol" transform="translate(172, 0)" style="font-size: 20px; text-anchor: middle; font-family: 'Google Sans'; fill: rgb(0, 0, 0); pointer-events: none; dominant-baseline: middle;">+</text>
+                    </g>
+                    <g id="nodo-5" class="node nodo-clickable" transform="translate(269, 6610)">
+                        <rect rx="8" ry="8" style="fill: rgb(186, 211, 238);" x="-18" y="-27.5" width="282.46875" height="55"></rect>
+                        <text class="node-name" style="text-anchor: start; font-size: 20px; font-family: 'Google Sans'; dominant-baseline: middle; fill: rgb(0, 0, 0); pointer-events: none;">Seguridad en HTTP (HTTPS)</text>
+                        <circle r="12" fill-opacity="1" transform="translate(286.46875, 0)" style="fill: rgb(186, 211, 238);"></circle>
+                        <text id="symbol-nodo-5" class="expand-symbol" transform="translate(286.46875, 0)" style="font-size: 20px; text-anchor: middle; font-family: 'Google Sans'; fill: rgb(0, 0, 0); pointer-events: none; dominant-baseline: middle;">+</text>
+                    </g>
+                    
+                    <g id="hijos-nodo-1" class="grupo-hijos oculto">
+                        </g>
+                    <g id="hijos-nodo-2" class="grupo-hijos oculto">
+                        </g>
+                    <g id="hijos-nodo-3" class="grupo-hijos oculto">
+                        </g>
+                    <g id="hijos-nodo-4" class="grupo-hijos oculto">
+                         </g>
+                    <g id="hijos-nodo-5" class="grupo-hijos oculto">
+                        </g>
+                </g>
+            </g>
+        </svg>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const nodosClickeables = document.querySelectorAll('.nodo-clickable');
+
+            nodosClickeables.forEach(nodo => {
+                const nodoId = nodo.id;
+                const idGrupoHijos = `hijos-${nodoId}`;
+                const grupoHijos = document.getElementById(idGrupoHijos);
+                const simbolo = document.getElementById(`symbol-${nodoId}`);
+
+                if (grupoHijos) {
+                    nodo.addEventListener('click', (event) => {
+                        event.stopPropagation();
+                        
+                        grupoHijos.classList.toggle('oculto');
+                        
+                        if (simbolo) {
+                            if (grupoHijos.classList.contains('oculto')) {
+                                simbolo.textContent = '+';
+                            } else {
+                                simbolo.textContent = '-';
+                            }
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
